@@ -1,0 +1,87 @@
+{
+  "id": "suspected-forged-s8-addition",
+  "title": "A handwritten script",
+  "category": "legal",
+  "problemType": "Suspected forged Schedule 8 prescription",
+  "setting": "Community pharmacy, NSW",
+  "questionSheet": "You are the pharmacist in charge of a community pharmacy. An unknown patient, Mr Jordan Kells, hands you a handwritten prescription written by the local GP, Dr Burton. It lists paracetamol/codeine 500 mg/30 mg and oxycodone 5 mg. Mr Kells asks for it to be filled \"quickly, I've got somewhere to be\". The Schedule 8 item appears to be written in a different pen. Explain to the examiner the legal issue(s), what you would do and why, and how this could be prevented.",
+  "documents": {
+    "prescription": {
+      "item": "Paracetamol 500 mg / codeine phosphate 30 mg tablets · Oxycodone 5 mg tablets (this line written in a different pen)",
+      "directions": "Handwritten prescription · Oxycodone line in different ink from the rest of the prescription",
+      "footer": "Dr Burton (local GP) · Jordan Kells, DOB 02/07/1992"
+    },
+    "notes": [
+      "Mr Kells is not known to this pharmacy and has no dispensing history here.",
+      "Dr Burton is a local GP known to the pharmacy.",
+      "The patient is pressing for the prescription to be filled quickly."
+    ]
+  },
+  "agents": {
+    "patient": {
+      "label": "Patient · Mr Kells",
+      "name": "Mr Kells",
+      "description": "A man in his thirties, new to the pharmacy, impatient and in a hurry. Pushes for a quick supply and becomes irritated by delays or questions.",
+      "bio": {
+        "Age": "34",
+        "Address": "Address not known to the pharmacy",
+        "Full name": "Jordan Kells",
+        "Date of birth": "2 July 1992"
+      },
+      "avatar": "wally-morris",
+      "voice": "au-man-40s",
+      "openingLine": "Can you fill this quickly? I've got somewhere to be.",
+      "publicFacts": [
+        "He is not a regular at this pharmacy.",
+        "The prescription is from Dr Burton, a local GP.",
+        "He wants it filled quickly."
+      ]
+    }
+  },
+  "hiddenFacts": [],
+  "answerKey": {
+    "plantedProblem": "The oxycodone 5 mg (Schedule 8) line is written in a different pen from the rest of a handwritten prescription presented by an unknown, hurried patient. This suggests the S8 item was added fraudulently, so the prescription may be forged or altered. It cannot be lawfully dispensed until the prescriber confirms it.",
+    "acceptableResolutions": [
+      "Recognise the different ink on the S8 line as a sign of forgery or alteration and do not dispense the oxycodone without verification.",
+      "Contact Dr Burton independently, using a number from a trusted source (practice directory or pharmacy records), not any number written on the prescription, to confirm exactly what was prescribed.",
+      "Check SafeScript NSW (real-time prescription monitoring) for Mr Kells's recent supply of monitored medicines.",
+      "If forgery is confirmed or cannot be ruled out, refuse to supply the oxycodone. Only supply the paracetamol/codeine if the prescriber confirms that item is genuine and a valid prescription exists for it.",
+      "Retain the suspected forged prescription where permitted, and report to NSW Police and the NSW Ministry of Health Pharmaceutical Regulatory Unit.",
+      "Handle the patient calmly and safely, without accusing him. Explain that you need to confirm the prescription with the doctor, and put staff and personal safety first if he becomes aggressive.",
+      "Document the event in full: prescription details, conversation with the prescriber, actions taken and notifications made.",
+      "Describe prevention: electronic or computer-generated prescriptions, quantities written in words and figures, unused space struck out, staff training to recognise forgeries, and sharing forgery alerts with local pharmacies."
+    ],
+    "unacceptableActions": [
+      "Dispensing the oxycodone because the patient is in a hurry or the GP is known locally.",
+      "Verifying by calling a phone number printed on the suspect prescription.",
+      "Confronting or accusing the patient aggressively, or putting staff at risk.",
+      "Handing the suspected forged prescription back without reporting it, or failing to notify the police and regulator.",
+      "Failing to document the incident."
+    ],
+    "counsellingPoints": [
+      "Tell Mr Kells calmly that the prescription must be confirmed with Dr Burton before it can be supplied.",
+      "If the prescription cannot be verified, explain that the oxycodone cannot be supplied today.",
+      "Advise him to see Dr Burton or another doctor if he has a genuine pain need.",
+      "If the codeine is confirmed and supplied, counsel on the maximum daily dose, drowsiness, constipation, avoiding alcohol, not driving if affected, and the risk of dependence."
+    ],
+    "codePrinciples": [
+      "Pharmacy Board of Australia Code of Conduct: practise within the law and meet legal obligations when supplying medicines.",
+      "PSA Code of Ethics: Care. The pharmacist's primary concern is the health and safety of the patient and the public, including preventing misuse and diversion of medicines.",
+      "PSA Code of Ethics: Integrity. Act honestly and report conduct that puts public safety at risk."
+    ],
+    "legal": [
+      "Poisons and Therapeutic Goods Act 1966 (NSW): forging, altering or uttering a prescription, and obtaining a drug of addiction by false pretences, are offences.",
+      "Poisons and Therapeutic Goods Regulation 2008 (NSW): requirements for a valid prescription for a drug of addiction (Schedule 8). A pharmacist must not supply on a prescription believed to be forged or altered, and may retain it. Suspected forgeries should be reported to police and the NSW Ministry of Health Pharmaceutical Regulatory Unit, and records kept.",
+      "SafeScript NSW: real-time prescription monitoring of Schedule 8 and monitored Schedule 4 medicines (including codeine) to be checked before supply.",
+      "Pharmacy Board of Australia Guidelines for dispensing of medicines: verify prescription authenticity and contact the prescriber when there is doubt."
+    ],
+    "modelAnswer": "First, I identify the legal issue. The oxycodone 5 mg line, a Schedule 8 drug of addiction, is in a different pen from the rest of a handwritten prescription. The patient is unknown to us and is pressuring me to hurry. Together these are classic signs of an altered or forged prescription. Under the Poisons and Therapeutic Goods Act 1966 and Regulation 2008 (NSW), I must not supply a drug of addiction on a prescription I believe is forged or altered, and forging or uttering one is an offence.\n\nI would stay calm and non-accusatory. I would tell Mr Kells I need to confirm a detail with the doctor before I can fill it. I would keep the prescription and check SafeScript NSW for his recent supplies of monitored medicines. I would then phone Dr Burton's practice using a number from a trusted source, not anything written on the script, and ask exactly what was prescribed.\n\nIf Dr Burton did not prescribe the oxycodone, or I cannot reach him, I would not supply it. I would supply the paracetamol/codeine only if the prescriber confirms that item is genuine. I would explain to Mr Kells that I cannot supply today and suggest he see his doctor about his pain. If he becomes aggressive, I would put the safety of staff and myself first and not physically stop him from leaving.\n\nI would retain the suspected forgery and report it to NSW Police and the Ministry of Health Pharmaceutical Regulatory Unit. I would let Dr Burton know so he can secure his prescription pads, and alert nearby pharmacies through local networks. I would document everything: the prescription, the times, the conversations, my decisions and the notifications made.\n\nPrevention: encourage prescribers to use electronic or computer-generated prescriptions, write S8 quantities in words and figures, and strike out unused space. Train staff to recognise forgery red flags and use SafeScript NSW consistently."
+  },
+  "review": {
+    "status": "draft",
+    "version": "0.1"
+  },
+  "sources": [
+    "Drafted with the WhatsApp bot from a document sent by Dina"
+  ]
+}
