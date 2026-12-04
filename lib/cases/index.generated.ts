@@ -48,6 +48,7 @@ import case_s8_emergency_supply_dexamphetamine from "@/data/cases/s8-emergency-s
 import case_s8_safe_key_communal_drawer from "@/data/cases/s8-safe-key-communal-drawer.json";
 import case_semaglutide_mirtazapine_weight_gain from "@/data/cases/semaglutide-mirtazapine-weight-gain.json";
 import case_staff_discussing_patients_overheard from "@/data/cases/staff-discussing-patients-overheard.json";
+import case_suspected_forged_s8_addition from "@/data/cases/suspected-forged-s8-addition.json";
 import case_tca_depression_af_falls_risk from "@/data/cases/tca-depression-af-falls-risk.json";
 import case_technician_does_all_counselling from "@/data/cases/technician-does-all-counselling.json";
 import case_telehealth_cannabis from "@/data/cases/telehealth-cannabis.json";
@@ -106,6 +107,7 @@ export const RAW_CASES: unknown[] = [
   case_s8_safe_key_communal_drawer,
   case_semaglutide_mirtazapine_weight_gain,
   case_staff_discussing_patients_overheard,
+  case_suspected_forged_s8_addition,
   case_tca_depression_af_falls_risk,
   case_technician_does_all_counselling,
   case_telehealth_cannabis,
